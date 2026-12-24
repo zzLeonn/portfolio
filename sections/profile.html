@@ -1,46 +1,54 @@
-<section id="profile-section">
 
-  <div class="section__pic-container">
+<div id="profile-section" class="profile-hero">
+
+  <!-- PROFILE IMAGE -->
+  <div class="section__pic-container profile-animate profile-image">
     <img
       src="assets/profile-pic.png"
       alt="Kaung Zin Thant profile picture"
-      loading="lazy"
+      loading="eager"
+      fetchpriority="high"
     />
   </div>
 
+  <!-- PROFILE INFORMATION -->
   <div class="section__text">
 
-    <p class="section__text__p1">Hello, I'm</p>
 
-    <h1 class="title">Kaung Zin Thant</h1>
+    <p class="section__text__p1 profile-animate profile-intro">
+      Hello, I'm
+    </p>
 
-    <p class="section__text__p2">
+    <h1 class="title profile-animate profile-name">
+      Kaung Zin Thant
+    </h1>
+
+    <p class="section__text__p2 profile-animate profile-role">
       Computer Science Graduate
     </p>
 
-    <div class="btn-container">
+    <p class="profile-description profile-animate">
+      Interested in frontend development and IT support, with experience
+      in technical troubleshooting and building web applications.
+    </p>
 
-      <button
-        class="btn btn-color-2"
-        onclick="window.open('assets/kztresume.pdf')"
-      >
-        Download CV
-      </button>
-
-      <button
-        class="btn btn-color-1"
-        onclick="location.href='#contact'"
-      >
-        Contact Info
-      </button>
-
+    <!-- SKILL LABELS -->
+    <div class="profile-skills profile-animate">
+      <span>Frontend Development</span>
+      <span>React</span>
+      <span>IT Support</span>
     </div>
 
-    <div id="socials-container">
+
+
+    <!-- SOCIAL LINKS -->
+    <div id="socials-container" class="profile-animate profile-socials">
 
       <a
         href="https://linkedin.com/in/kaungzinthant100"
         target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn profile"
       >
         <img
           src="assets/linkedin.png"
@@ -52,10 +60,12 @@
       <a
         href="https://github.com/zzLeonn"
         target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub profile"
       >
         <img
           src="assets/github.png"
-          alt="Github profile"
+          alt="GitHub profile"
           class="icon"
         />
       </a>
@@ -64,4 +74,4 @@
 
   </div>
 
-</section>
+</div>
